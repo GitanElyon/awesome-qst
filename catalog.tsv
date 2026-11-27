@@ -23,5 +23,5 @@ sudo.sh	Sudo	1.0.0	GitanElyon	Runs commands with elevated privileges.
 symbols.sh	Symbols	2.0.0	GitanElyon	Browses Nerd Fonts symbols.
 system.sh	System Power	1.0.0	GitanElyon	Reboots, powers off, or suspends the computer.
 todo.sh	Todo	1.0.2	GitanElyon	Manages a simple todo list.
-volume.sh	Volume	2.0.0	GitanElyon	Adjusts audio volume, switches outputs/inputs, and controls app streams.
+volume.sh	Volume	3.0.0	GitanElyon	Minimal volume controller.
 weather.sh	Weather	1.0.0	GitanElyon	Shows current weather and forecast for your area.
